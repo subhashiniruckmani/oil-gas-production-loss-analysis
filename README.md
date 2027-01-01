@@ -11,5 +11,5 @@ Python, SQL Server and Power BI project using made-up sample data.
 
 Finding: equipment failure caused the largest loss.
 
-![Overview](overview.png)
+![Loss Details](Overview.png)
 ![Loss Details](loss_details.png)
