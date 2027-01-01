@@ -1,0 +1,327 @@
+Date,Asset,Category,Source,LostBarrels
+2025-01-01,Platform A,Unplanned,Weather,458
+2025-01-03,Platform A,Planned,Scheduled maintenance,1796
+2025-01-04,Platform A,Unplanned,Equipment failure,1137
+2025-01-04,Platform C,Unplanned,Equipment failure,291
+2025-01-05,Platform A,Unplanned,Equipment failure,1761
+2025-01-10,Platform B,Unplanned,Equipment failure,1414
+2025-01-10,Platform C,Unplanned,Equipment failure,2251
+2025-01-14,Platform B,Planned,Inspection,1855
+2025-01-18,Platform C,Planned,Scheduled maintenance,1812
+2025-01-20,Platform A,Planned,Scheduled maintenance,2445
+2025-01-23,Platform A,Unplanned,Power outage,2299
+2025-01-24,Platform C,Unplanned,Weather,2470
+2025-01-28,Platform A,Planned,Inspection,925
+2025-01-29,Platform A,Unplanned,Equipment failure,1245
+2025-01-29,Platform B,Unplanned,Weather,488
+2025-01-29,Platform C,Planned,Scheduled maintenance,259
+2025-02-03,Platform C,Unplanned,Equipment failure,1606
+2025-02-04,Platform C,Unplanned,Weather,2289
+2025-02-07,Platform A,Unplanned,Weather,2025
+2025-02-11,Platform C,Planned,Inspection,1068
+2025-02-14,Platform C,Unplanned,Weather,355
+2025-02-17,Platform C,Planned,Inspection,605
+2025-02-19,Platform B,Unplanned,Power outage,1412
+2025-02-20,Platform A,Unplanned,Equipment failure,1847
+2025-02-20,Platform C,Planned,Inspection,1542
+2025-02-21,Platform C,Unplanned,Equipment failure,1291
+2025-02-25,Platform B,Planned,Scheduled maintenance,2404
+2025-03-01,Platform B,Unplanned,Equipment failure,627
+2025-03-03,Platform A,Planned,Scheduled maintenance,669
+2025-03-05,Platform A,Planned,Inspection,1410
+2025-03-07,Platform B,Unplanned,Power outage,575
+2025-03-14,Platform C,Unplanned,Power outage,1410
+2025-03-16,Platform B,Unplanned,Equipment failure,2067
+2025-03-16,Platform C,Planned,Inspection,2423
+2025-03-19,Platform C,Unplanned,Power outage,570
+2025-03-25,Platform A,Planned,Inspection,496
+2025-03-26,Platform B,Planned,Scheduled maintenance,1671
+2025-03-28,Platform B,Unplanned,Weather,909
+2025-03-29,Platform A,Planned,Scheduled maintenance,1509
+2025-03-30,Platform C,Planned,Inspection,2434
+2025-03-31,Platform B,Unplanned,Equipment failure,2464
+2025-04-03,Platform C,Unplanned,Weather,1961
+2025-04-06,Platform B,Unplanned,Equipment failure,1906
+2025-04-07,Platform A,Unplanned,Power outage,766
+2025-04-07,Platform C,Unplanned,Weather,1334
+2025-04-09,Platform B,Unplanned,Equipment failure,2251
+2025-04-19,Platform A,Planned,Scheduled maintenance,2305
+2025-04-21,Platform B,Unplanned,Power outage,1625
+2025-04-23,Platform B,Planned,Inspection,613
+2025-04-24,Platform C,Unplanned,Power outage,535
+2025-04-27,Platform C,Unplanned,Weather,1068
+2025-04-28,Platform A,Unplanned,Equipment failure,1872
+2025-05-01,Platform A,Unplanned,Weather,1192
+2025-05-07,Platform B,Unplanned,Weather,683
+2025-05-08,Platform A,Planned,Inspection,759
+2025-05-08,Platform B,Unplanned,Equipment failure,1474
+2025-05-10,Platform A,Unplanned,Power outage,1634
+2025-05-13,Platform A,Planned,Inspection,2292
+2025-05-20,Platform A,Unplanned,Weather,1214
+2025-05-27,Platform B,Unplanned,Equipment failure,1930
+2025-05-27,Platform C,Planned,Scheduled maintenance,2012
+2025-05-28,Platform A,Unplanned,Equipment failure,862
+2025-05-31,Platform A,Unplanned,Weather,2343
+2025-06-01,Platform B,Planned,Inspection,2478
+2025-06-05,Platform C,Unplanned,Weather,1849
+2025-06-10,Platform C,Planned,Scheduled maintenance,2005
+2025-06-13,Platform A,Unplanned,Equipment failure,2216
+2025-06-14,Platform A,Unplanned,Weather,295
+2025-06-15,Platform A,Unplanned,Power outage,2011
+2025-06-16,Platform A,Unplanned,Power outage,590
+2025-06-20,Platform B,Planned,Inspection,522
+2025-06-20,Platform C,Unplanned,Power outage,2167
+2025-06-24,Platform A,Planned,Scheduled maintenance,2422
+2025-06-24,Platform B,Unplanned,Equipment failure,732
+2025-06-24,Platform C,Unplanned,Power outage,1442
+2025-06-25,Platform B,Planned,Scheduled maintenance,728
+2025-06-25,Platform C,Planned,Inspection,681
+2025-06-27,Platform A,Planned,Inspection,986
+2025-06-29,Platform B,Unplanned,Weather,917
+2025-07-01,Platform A,Unplanned,Equipment failure,1890
+2025-07-02,Platform C,Planned,Inspection,496
+2025-07-05,Platform A,Planned,Scheduled maintenance,2300
+2025-07-06,Platform B,Unplanned,Equipment failure,2015
+2025-07-10,Platform B,Planned,Inspection,732
+2025-07-11,Platform B,Unplanned,Power outage,585
+2025-07-14,Platform B,Unplanned,Power outage,2037
+2025-07-16,Platform B,Unplanned,Weather,1393
+2025-07-18,Platform B,Planned,Scheduled maintenance,1430
+2025-07-21,Platform C,Unplanned,Weather,1533
+2025-07-25,Platform A,Unplanned,Equipment failure,429
+2025-07-25,Platform B,Unplanned,Equipment failure,1231
+2025-07-29,Platform B,Unplanned,Power outage,746
+2025-07-31,Platform A,Planned,Scheduled maintenance,2435
+2025-08-01,Platform B,Unplanned,Equipment failure,521
+2025-08-08,Platform B,Unplanned,Weather,1250
+2025-08-09,Platform A,Unplanned,Equipment failure,1759
+2025-08-11,Platform B,Unplanned,Weather,2077
+2025-08-11,Platform C,Unplanned,Weather,222
+2025-08-17,Platform B,Unplanned,Equipment failure,774
+2025-08-25,Platform B,Unplanned,Equipment failure,1900
+2025-08-25,Platform C,Unplanned,Weather,1265
+2025-08-26,Platform B,Unplanned,Power outage,1891
+2025-08-30,Platform B,Planned,Scheduled maintenance,812
+2025-08-31,Platform A,Planned,Inspection,2165
+2025-08-31,Platform C,Unplanned,Equipment failure,967
+2025-09-01,Platform B,Unplanned,Equipment failure,408
+2025-09-03,Platform B,Unplanned,Equipment failure,1918
+2025-09-06,Platform A,Planned,Inspection,557
+2025-09-06,Platform C,Unplanned,Equipment failure,2280
+2025-09-08,Platform B,Unplanned,Equipment failure,1024
+2025-09-12,Platform C,Unplanned,Power outage,1620
+2025-09-16,Platform C,Planned,Scheduled maintenance,2497
+2025-09-17,Platform C,Unplanned,Weather,2286
+2025-09-18,Platform A,Unplanned,Equipment failure,1346
+2025-09-22,Platform A,Unplanned,Equipment failure,2364
+2025-09-24,Platform C,Planned,Scheduled maintenance,1250
+2025-09-26,Platform A,Planned,Scheduled maintenance,675
+2025-09-28,Platform A,Planned,Scheduled maintenance,1450
+2025-10-01,Platform B,Unplanned,Equipment failure,664
+2025-10-02,Platform C,Planned,Scheduled maintenance,622
+2025-10-04,Platform B,Unplanned,Weather,1723
+2025-10-12,Platform C,Unplanned,Equipment failure,917
+2025-10-14,Platform A,Unplanned,Equipment failure,2371
+2025-10-14,Platform C,Unplanned,Power outage,1729
+2025-10-15,Platform A,Unplanned,Weather,1687
+2025-10-16,Platform C,Unplanned,Equipment failure,741
+2025-10-17,Platform C,Unplanned,Weather,1085
+2025-10-21,Platform B,Planned,Inspection,233
+2025-10-22,Platform A,Unplanned,Weather,743
+2025-10-25,Platform C,Unplanned,Equipment failure,353
+2025-10-31,Platform B,Unplanned,Weather,849
+2025-10-31,Platform C,Planned,Scheduled maintenance,1484
+2025-11-05,Platform C,Unplanned,Equipment failure,664
+2025-11-08,Platform B,Unplanned,Weather,1769
+2025-11-14,Platform A,Unplanned,Equipment failure,1291
+2025-11-14,Platform C,Unplanned,Equipment failure,646
+2025-11-18,Platform B,Planned,Inspection,2102
+2025-11-20,Platform C,Unplanned,Weather,1932
+2025-11-27,Platform C,Unplanned,Equipment failure,1785
+2025-11-28,Platform A,Planned,Scheduled maintenance,2161
+2025-11-28,Platform B,Unplanned,Equipment failure,249
+2025-11-28,Platform C,Unplanned,Weather,2110
+2025-12-06,Platform C,Planned,Inspection,1630
+2025-12-07,Platform C,Unplanned,Weather,1235
+2025-12-08,Platform B,Unplanned,Equipment failure,1012
+2025-12-09,Platform C,Unplanned,Equipment failure,1002
+2025-12-10,Platform A,Unplanned,Weather,827
+2025-12-10,Platform C,Unplanned,Power outage,1767
+2025-12-11,Platform B,Unplanned,Equipment failure,2405
+2025-12-12,Platform C,Planned,Inspection,1826
+2025-12-15,Platform A,Unplanned,Weather,1055
+2025-12-15,Platform C,Unplanned,Weather,622
+2025-12-17,Platform A,Unplanned,Weather,1492
+2025-12-17,Platform C,Unplanned,Weather,623
+2025-12-18,Platform A,Unplanned,Equipment failure,1207
+2025-12-24,Platform C,Planned,Scheduled maintenance,2470
+2025-12-27,Platform A,Unplanned,Weather,730
+2025-12-27,Platform C,Unplanned,Power outage,2200
+2025-12-29,Platform C,Unplanned,Power outage,374
+2026-01-03,Platform C,Planned,Scheduled maintenance,924
+2026-01-05,Platform C,Unplanned,Weather,1823
+2026-01-06,Platform A,Unplanned,Equipment failure,2296
+2026-01-10,Platform B,Unplanned,Equipment failure,1337
+2026-01-10,Platform C,Unplanned,Equipment failure,1678
+2026-01-12,Platform B,Unplanned,Equipment failure,258
+2026-01-12,Platform C,Unplanned,Equipment failure,1708
+2026-01-13,Platform B,Unplanned,Equipment failure,503
+2026-01-15,Platform C,Planned,Scheduled maintenance,1531
+2026-01-16,Platform B,Unplanned,Equipment failure,641
+2026-01-21,Platform C,Unplanned,Power outage,1294
+2026-01-22,Platform B,Unplanned,Equipment failure,1276
+2026-01-23,Platform A,Unplanned,Power outage,392
+2026-01-25,Platform A,Unplanned,Equipment failure,1412
+2026-01-25,Platform C,Unplanned,Equipment failure,1690
+2026-01-26,Platform B,Unplanned,Weather,1910
+2026-01-27,Platform B,Unplanned,Equipment failure,2353
+2026-01-28,Platform C,Planned,Scheduled maintenance,2273
+2026-01-29,Platform A,Planned,Inspection,1004
+2026-02-01,Platform A,Unplanned,Equipment failure,873
+2026-02-02,Platform A,Unplanned,Power outage,546
+2026-02-05,Platform B,Unplanned,Equipment failure,968
+2026-02-07,Platform B,Planned,Scheduled maintenance,629
+2026-02-17,Platform B,Unplanned,Power outage,2074
+2026-02-20,Platform A,Unplanned,Weather,422
+2026-02-21,Platform B,Unplanned,Power outage,421
+2026-02-22,Platform A,Unplanned,Equipment failure,403
+2026-02-22,Platform C,Planned,Scheduled maintenance,471
+2026-02-23,Platform A,Unplanned,Power outage,1877
+2026-02-28,Platform A,Planned,Scheduled maintenance,1148
+2026-03-03,Platform C,Unplanned,Power outage,1458
+2026-03-04,Platform C,Unplanned,Weather,1989
+2026-03-08,Platform A,Unplanned,Equipment failure,554
+2026-03-08,Platform C,Planned,Inspection,1284
+2026-03-09,Platform C,Unplanned,Equipment failure,2306
+2026-03-10,Platform B,Unplanned,Weather,479
+2026-03-12,Platform A,Planned,Scheduled maintenance,342
+2026-03-13,Platform A,Planned,Scheduled maintenance,1065
+2026-03-15,Platform C,Unplanned,Weather,2053
+2026-03-16,Platform A,Unplanned,Equipment failure,690
+2026-03-16,Platform B,Planned,Scheduled maintenance,583
+2026-03-18,Platform A,Unplanned,Power outage,799
+2026-03-18,Platform B,Unplanned,Equipment failure,1145
+2026-03-18,Platform C,Planned,Inspection,1610
+2026-03-19,Platform A,Planned,Scheduled maintenance,1020
+2026-03-20,Platform A,Planned,Inspection,674
+2026-03-20,Platform B,Unplanned,Power outage,1100
+2026-03-25,Platform B,Unplanned,Weather,2204
+2026-03-26,Platform C,Planned,Scheduled maintenance,1988
+2026-03-30,Platform B,Planned,Scheduled maintenance,888
+2026-03-31,Platform A,Unplanned,Equipment failure,812
+2026-04-03,Platform C,Planned,Scheduled maintenance,1646
+2026-04-05,Platform B,Planned,Scheduled maintenance,2389
+2026-04-05,Platform C,Planned,Scheduled maintenance,985
+2026-04-11,Platform B,Unplanned,Weather,1446
+2026-04-12,Platform C,Unplanned,Weather,227
+2026-04-15,Platform A,Unplanned,Equipment failure,2285
+2026-04-19,Platform A,Planned,Inspection,782
+2026-04-19,Platform B,Planned,Inspection,870
+2026-04-20,Platform C,Planned,Inspection,1065
+2026-04-21,Platform A,Unplanned,Equipment failure,1004
+2026-04-28,Platform B,Unplanned,Equipment failure,492
+2026-05-02,Platform C,Planned,Scheduled maintenance,1391
+2026-05-03,Platform A,Unplanned,Equipment failure,1090
+2026-05-05,Platform C,Planned,Scheduled maintenance,1661
+2026-05-09,Platform C,Unplanned,Equipment failure,2183
+2026-05-11,Platform C,Unplanned,Equipment failure,2045
+2026-05-12,Platform C,Unplanned,Power outage,1645
+2026-05-14,Platform B,Unplanned,Power outage,1662
+2026-05-15,Platform A,Unplanned,Weather,384
+2026-05-17,Platform A,Planned,Inspection,443
+2026-05-19,Platform B,Planned,Scheduled maintenance,739
+2026-05-24,Platform C,Unplanned,Weather,687
+2026-05-28,Platform A,Planned,Scheduled maintenance,2404
+2026-05-30,Platform A,Planned,Scheduled maintenance,2043
+2026-06-01,Platform C,Planned,Scheduled maintenance,465
+2026-06-05,Platform C,Unplanned,Equipment failure,1949
+2026-06-08,Platform A,Planned,Scheduled maintenance,1085
+2026-06-14,Platform B,Planned,Scheduled maintenance,828
+2026-06-29,Platform C,Unplanned,Equipment failure,1775
+2026-06-30,Platform C,Planned,Scheduled maintenance,1637
+2026-07-01,Platform A,Unplanned,Equipment failure,827
+2026-07-01,Platform B,Unplanned,Power outage,934
+2026-07-02,Platform A,Unplanned,Equipment failure,2420
+2026-07-05,Platform B,Unplanned,Equipment failure,2338
+2026-07-05,Platform C,Planned,Scheduled maintenance,1567
+2026-07-07,Platform B,Unplanned,Power outage,1126
+2026-07-09,Platform A,Unplanned,Equipment failure,784
+2026-07-11,Platform B,Unplanned,Equipment failure,1006
+2026-07-12,Platform C,Unplanned,Power outage,372
+2026-07-13,Platform C,Planned,Scheduled maintenance,651
+2026-07-19,Platform B,Planned,Inspection,1187
+2026-07-21,Platform A,Unplanned,Weather,2359
+2026-07-21,Platform B,Unplanned,Equipment failure,1340
+2026-07-24,Platform A,Unplanned,Equipment failure,2342
+2026-07-24,Platform C,Planned,Scheduled maintenance,1205
+2026-07-25,Platform B,Unplanned,Weather,278
+2026-07-26,Platform B,Unplanned,Equipment failure,2178
+2026-07-26,Platform C,Unplanned,Power outage,1965
+2026-07-27,Platform A,Unplanned,Equipment failure,2253
+2026-07-27,Platform B,Unplanned,Equipment failure,1812
+2026-07-30,Platform B,Unplanned,Equipment failure,1712
+2026-07-30,Platform C,Unplanned,Equipment failure,1002
+2026-07-31,Platform A,Unplanned,Power outage,558
+2026-07-31,Platform B,Unplanned,Equipment failure,1160
+2026-07-31,Platform C,Unplanned,Equipment failure,453
+2026-08-02,Platform A,Unplanned,Equipment failure,1333
+2026-08-05,Platform A,Unplanned,Equipment failure,1993
+2026-08-09,Platform C,Planned,Scheduled maintenance,674
+2026-08-12,Platform A,Unplanned,Weather,2064
+2026-08-14,Platform A,Unplanned,Weather,2402
+2026-08-17,Platform A,Unplanned,Equipment failure,600
+2026-08-21,Platform A,Planned,Scheduled maintenance,374
+2026-08-21,Platform B,Unplanned,Equipment failure,1021
+2026-08-22,Platform C,Unplanned,Equipment failure,1983
+2026-08-23,Platform B,Unplanned,Equipment failure,1216
+2026-08-23,Platform C,Unplanned,Equipment failure,432
+2026-08-24,Platform B,Unplanned,Equipment failure,1356
+2026-08-25,Platform C,Planned,Inspection,339
+2026-08-28,Platform B,Planned,Scheduled maintenance,1125
+2026-09-01,Platform A,Unplanned,Power outage,207
+2026-09-03,Platform B,Unplanned,Equipment failure,343
+2026-09-04,Platform C,Planned,Inspection,2220
+2026-09-06,Platform C,Planned,Inspection,674
+2026-09-10,Platform C,Planned,Scheduled maintenance,1397
+2026-09-11,Platform C,Unplanned,Equipment failure,2161
+2026-09-13,Platform A,Unplanned,Power outage,826
+2026-09-15,Platform C,Unplanned,Equipment failure,1285
+2026-09-17,Platform C,Unplanned,Equipment failure,732
+2026-09-20,Platform B,Unplanned,Equipment failure,1223
+2026-09-21,Platform B,Unplanned,Equipment failure,1623
+2026-09-22,Platform A,Unplanned,Weather,1456
+2026-09-22,Platform C,Unplanned,Equipment failure,1664
+2026-09-28,Platform A,Unplanned,Equipment failure,1142
+2026-09-28,Platform B,Planned,Inspection,860
+2026-09-28,Platform C,Unplanned,Equipment failure,764
+2026-10-01,Platform C,Planned,Inspection,661
+2026-10-04,Platform B,Planned,Scheduled maintenance,1145
+2026-10-04,Platform C,Unplanned,Equipment failure,2477
+2026-10-06,Platform B,Planned,Scheduled maintenance,1460
+2026-10-08,Platform C,Planned,Scheduled maintenance,2007
+2026-10-09,Platform A,Planned,Scheduled maintenance,2052
+2026-10-09,Platform C,Unplanned,Power outage,654
+2026-10-12,Platform A,Unplanned,Weather,317
+2026-10-14,Platform B,Unplanned,Weather,1512
+2026-10-15,Platform A,Unplanned,Equipment failure,998
+2026-10-18,Platform A,Unplanned,Power outage,1813
+2026-10-18,Platform B,Unplanned,Equipment failure,2354
+2026-10-18,Platform C,Planned,Scheduled maintenance,1499
+2026-10-19,Platform A,Unplanned,Equipment failure,367
+2026-10-21,Platform A,Unplanned,Power outage,737
+2026-10-28,Platform B,Unplanned,Weather,1961
+2026-10-31,Platform C,Unplanned,Equipment failure,2144
+2026-11-06,Platform C,Unplanned,Weather,2223
+2026-11-07,Platform A,Unplanned,Power outage,651
+2026-11-11,Platform A,Planned,Scheduled maintenance,1476
+2026-11-13,Platform C,Planned,Scheduled maintenance,2307
+2026-11-19,Platform A,Planned,Scheduled maintenance,349
+2026-11-23,Platform A,Unplanned,Equipment failure,1011
+2026-11-25,Platform A,Unplanned,Equipment failure,2356
+2026-11-30,Platform B,Unplanned,Weather,1917
+2026-12-07,Platform B,Unplanned,Power outage,1278
+2026-12-10,Platform C,Planned,Scheduled maintenance,479
+2026-12-11,Platform A,Unplanned,Equipment failure,2118
+2026-12-11,Platform C,Planned,Scheduled maintenance,2134
+2026-12-27,Platform A,Planned,Inspection,1074
+2026-12-29,Platform C,Unplanned,Equipment failure,770
